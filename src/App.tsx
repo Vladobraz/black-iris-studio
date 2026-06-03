@@ -142,17 +142,17 @@ export default function App() {
             <h2 className="font-serif text-4xl md:text-6xl lg:text-7xl mb-16 text-white">READY TO ELEVATE <br/><span className="italic text-indigo-200/60">YOUR BRAND?</span></h2>
             
             <div className="flex flex-col md:flex-row items-center justify-center gap-6">
-              <a href="https://wa.me/79991234567" target="_blank" rel="noreferrer" className="flex items-center gap-3 bg-white/[0.03] border border-white/10 hover:border-green-500/50 hover:bg-green-500/10 hover:shadow-[0_0_20px_rgba(34,197,94,0.2)] px-8 py-5 rounded-full transition-all duration-300 w-full md:w-auto justify-center group/icon">
+              <a href="https://wa.me/79964502074" target="_blank" rel="noreferrer" className="flex items-center gap-3 bg-white/[0.03] border border-white/10 hover:border-green-500/50 hover:bg-green-500/10 hover:shadow-[0_0_20px_rgba(34,197,94,0.2)] px-8 py-5 rounded-full transition-all duration-300 w-full md:w-auto justify-center group/icon">
                 <MessageCircle className="w-5 h-5 text-green-400 group-hover/icon:scale-110 transition-transform" />
                 <span className="font-medium tracking-wide">WhatsApp</span>
               </a>
               
-              <a href="https://t.me/your_username" target="_blank" rel="noreferrer" className="flex items-center gap-3 bg-white/[0.03] border border-white/10 hover:border-blue-500/50 hover:bg-blue-500/10 hover:shadow-[0_0_20px_rgba(59,130,246,0.2)] px-8 py-5 rounded-full transition-all duration-300 w-full md:w-auto justify-center group/icon">
+              <a href="https://t.me/black_iris_studio" target="_blank" rel="noreferrer" className="flex items-center gap-3 bg-white/[0.03] border border-white/10 hover:border-blue-500/50 hover:bg-blue-500/10 hover:shadow-[0_0_20px_rgba(59,130,246,0.2)] px-8 py-5 rounded-full transition-all duration-300 w-full md:w-auto justify-center group/icon">
                 <Send className="w-5 h-5 text-blue-400 group-hover/icon:scale-110 transition-transform" />
                 <span className="font-medium tracking-wide">Telegram</span>
               </a>
 
-              <a href="mailto:hello.blackiris@gmail.com" className="flex items-center gap-3 bg-white text-black px-8 py-5 rounded-full hover:bg-gray-200 hover:scale-105 transition-all duration-300 w-full md:w-auto justify-center font-bold">
+              <a href="mailto:hello.blackiris.studio@gmail.com" className="flex items-center gap-3 bg-white text-black px-8 py-5 rounded-full hover:bg-gray-200 hover:scale-105 transition-all duration-300 w-full md:w-auto justify-center font-bold">
                 <Mail className="w-5 h-5" />
                 <span className="tracking-wide">Send Email</span>
               </a>
